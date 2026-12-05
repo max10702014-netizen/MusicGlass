@@ -1,0 +1,38 @@
+name: MusicGlassIOS
+options:
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: 99GR2T9FB3
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  MusicGlass:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - path: ../Sources/MusicGlass/Models.swift
+      - path: ../Sources/MusicGlass/InnerTube.swift
+      - path: ../Sources/MusicGlass/Lyrics.swift
+      - path: ../Sources/MusicGlass/Translate.swift
+      - path: Data
+        type: folder
+        buildPhase: resources
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: MusicGlass
+        UIBackgroundModes: [audio]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        ITSAppUsesNonExemptEncryption: false
+        UIApplicationSupportsIndirectInputEvents: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.Jaewon.musicglass
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
