@@ -1,6 +1,6 @@
 # MusicGlass
 
-[🇰🇷 한국어](README.ko.md) · 🇺🇸 English
+🇺🇸 English · [🇰🇷 한국어](README.ko.md)
 
 A personal music app that plays audio from YouTube, for Mac and iPhone. It's a test build made to share with friends.
 **Please use it for personal use only.** Downloading YouTube videos or audio isn't allowed by YouTube's Terms of Service.
