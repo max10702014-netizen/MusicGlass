@@ -1,0 +1,23 @@
+# 빌드 결과물
+.build/
+MusicGlass.app/
+MusicGlass.dmg
+release/
+iOS/build/
+iOS/build-sim/
+iOS/MusicGlassIOS.xcodeproj/
+iOS-release/
+*.xcresult
+DerivedData/
+
+# 개인 데이터 (내 재생 기록·스포티파이·유튜브 계정 캐시) — 절대 올리지 않기
+iOS/Data/*
+!iOS/Data/.keep
+*.json.bak*
+youtube_cookies.txt
+spotify_token.json
+
+# 맥 잡파일
+.DS_Store
+.swiftpm/
+xcuserdata/
